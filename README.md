@@ -1,21 +1,25 @@
-# Hi, I'm Shubham Yadav (@dev-shubhamyadav) 👋
+# Hi, I'm Shubham Yadav 👋
 
-**1st-year B.Tech Electronics & Communication Engineering student at AKGEC (AKTU), Ghaziabad, India.**
+**First-year B.Tech Electronics & Communication Engineering student at AKGEC (AKTU), Ghaziabad, India.**
 
-I'm interested in the intersection of hardware and low-level software: how digital logic becomes an architecture, and how software uses that architecture efficiently. I'm building my foundations in semiconductor technology, RTL design, digital IC design, computer architecture, and low-level systems programming.
+I'm interested in the intersection of hardware and low-level software. I'm building my foundations in semiconductors, RTL design, digital IC design, computer architecture, and systems programming.
 
 ## Featured project: DiskLift
 
-**[DiskLift](https://github.com/dev-shubhamyadav/DiskLift)** is a native macOS utility built for Apple Silicon (arm64) using **C++**, **Objective-C++**, and **SwiftUI**.
+<img src="https://dev-shubhamyadav.github.io/DiskLift/icon.png" alt="DiskLift app icon" width="96" align="right" />
 
-- Inspect, extract, and verify archives and disk images.
+**[DiskLift](https://github.com/dev-shubhamyadav/DiskLift)** is a native macOS utility for Apple Silicon (arm64), built with **C++**, **Objective-C++**, and **SwiftUI**.
+
+- Inspect, extract, and verify disk images and archives.
 - APFS-aware space reclamation with explicit review and crash-safe recovery journals.
 - SHA-256 and Ed25519-verified update downloads.
-- Native SwiftUI interface, batch extraction queue, destination presets, and Finder tag preservation.
+- Sequential batch queue, custom destination presets, and supported Finder tag preservation.
 
-**Current release:** [v1.1.0](https://github.com/dev-shubhamyadav/DiskLift/releases/tag/v1.1.0)
+**Current release:** [v1.1.0, Build 110](https://github.com/dev-shubhamyadav/DiskLift/releases/tag/v1.1.0) · macOS 14+ · Apple Silicon
 
-[Project website](https://dev-shubhamyadav.github.io/DiskLift/) · [Repository](https://github.com/dev-shubhamyadav/DiskLift)
+**Release validation:** 35/35 release-gate groups · 94 live GUI checks · 24 layout checks passed. Native build and core safety tests pass on GitHub Actions.
+
+[Project website](https://dev-shubhamyadav.github.io/DiskLift/) · [Releases & documentation](https://github.com/dev-shubhamyadav/DiskLift) · [Launch on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7541869306633134080/)
 
 Install with Homebrew:
 
@@ -29,11 +33,12 @@ The trust command is an explicit decision to trust the developer's tap. Review t
 
 **Project technologies and tools:** `C` · `C++` · `Swift` · `SwiftUI` · `Git` · `GitHub Actions`
 
-**Learning focus:** `Semiconductors` · `Digital Logic` · `Digital IC Design` · `Computer Architecture` · `Verilog / RTL` · `Low-Level Systems`
+**Currently learning:** `Digital Logic` · `Digital IC Design` · `Computer Architecture` · `Verilog / RTL` · `Semiconductors`
 
 ## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/shubham-yadav-aa131a405/)
+- Professional contact: [shubhamyadav.code@gmail.com](mailto:shubhamyadav.code@gmail.com)
 - DiskLift support: [disklift.app@gmail.com](mailto:disklift.app@gmail.com)
 
 Always learning, building, and exploring the boundary between hardware and software.
